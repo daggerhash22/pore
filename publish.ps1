@@ -17,4 +17,4 @@ Remove-Item (Join-Path $here 'site') -Recurse -Force
 New-Item -ItemType File -Path (Join-Path $here '.nojekyll') -Force | Out-Null
 git add -A
 git -c user.name=daggerhash22 -c user.email=daggerhash22@users.noreply.github.com commit -m ("Update " + (Get-Date -Format 'yyyy-MM-dd HH:mm'))
-git push
+git push -u origin main
