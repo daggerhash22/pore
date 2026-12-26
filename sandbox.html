@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Pore sandbox</title>
+<style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}*{box-sizing:border-box}body{color:#f5f6f1;font-variant-numeric:tabular-nums;-webkit-user-select:none;user-select:none;background:#122129;margin:0;font:14px Segoe UI,system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;cursor:crosshair;width:100vw;height:100vh;display:block}.panel{background:#101f25e6;border:1px solid #ffffff23;border-radius:14px;flex-wrap:wrap;align-items:center;gap:4px;padding:5px;display:flex;position:fixed}#top{justify-content:space-between;top:12px;left:12px;right:12px}#bottom{justify-content:center;width:max-content;max-width:calc(100vw - 24px);bottom:12px;left:50%;transform:translate(-50%)}button{font:inherit;color:inherit;cursor:pointer;background:0 0;border:0;border-radius:8px;height:36px;padding:0 12px}button:hover{background:#ffffff12}button.on{color:#10201f;background:#9de1ce}input{accent-color:#9de1ce;width:120px}input:disabled{opacity:.35}#stats{color:#b3c4c7;padding:0 10px}.line{background:#ffffff23;width:1px;height:22px;margin:0 4px}</style>
+  <script type="module" crossorigin src="./assets/sandbox-Dl4WKOXw.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+</head>
+<body>
+<canvas></canvas>
+<div id="top" class="panel"><strong style="padding:0 10px">Sandbox prototype</strong><span id="stats">Loading…</span></div>
+<div id="bottom" class="panel">
+  <button data-tool="needle">Needle (1)</button>
+  <button data-tool="fingers">Fingers (2)</button>
+  <button data-tool="scalpel">Scalpel (3)</button>
+  <button data-tool="scoop">Scoop (4)</button>
+  <span class="line"></span>
+  <button id="section">Section (X)</button>
+  <input id="plane" type="range" min="1.6" max="9.4" step="0.05" value="5.5" disabled aria-label="Section position">
+  <button id="particles">Particles (P)</button>
+  <button id="reset">Reset (R)</button>
+</div>
+</body>
+</html>
