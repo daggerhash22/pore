@@ -1,7 +1,7 @@
 // Работа без интернета. Список файлов сборки и версию подставляет vite.config.js.
 // Страница берётся из сети, чтобы обновления приходили сразу, а из кэша — только
 // когда сеть молчит. Файлы сборки с отпечатком в имени не меняются: они из кэша.
-const FILES = ["assets/main-CtN-ZJst.js","assets/main-C_WpHuWm.js","assets/modulepreload-polyfill-BnyTyFZV.js","index.html","apple-touch-icon.png","icon-192.png","icon-512.png","icon-maskable.png","manifest.webmanifest"], CACHE = 'pore-617aca3c96';
+const FILES = ["assets/main-D2LJXOFp.js","assets/main-KoSyghaD.js","assets/modulepreload-polyfill-BnyTyFZV.js","index.html","apple-touch-icon.png","icon-192.png","icon-512.png","icon-maskable.png","manifest.webmanifest"], CACHE = 'pore-da49ce053a';
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   // Без отпечатка в имени — мимо кэша браузера, иначе можно запомнить старое.
