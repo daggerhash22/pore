@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Pore Smasher · 3D liquid lab</title>
+<style>body{color:#f5f6f1;-webkit-user-select:none;user-select:none;font-variant-numeric:tabular-nums;background:#122129;margin:0;font:13px Segoe UI,system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;cursor:crosshair;display:block}.panel{background:#101f25e8;border:1px solid #ffffff23;border-radius:12px;padding:10px 12px;position:fixed}#stats{white-space:pre;line-height:1.5;top:12px;left:12px}#knobs{grid-template-columns:auto 130px;align-items:center;gap:6px 10px;display:grid;top:12px;right:12px}#help{color:#b3c4c7;bottom:12px;left:12px}button,select{font:inherit;color:inherit;cursor:pointer;background:#ffffff14;border:0;border-radius:7px;padding:6px 10px}select option{background:#101f25}input{accent-color:#9de1ce;width:100%}@media (max-width:640px){#knobs{grid-template-columns:auto 90px;top:auto;bottom:12px}#help{display:none}}</style>
+  <script type="module" crossorigin src="../assets/liquid-BgUGEfqr.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="../assets/OrbitControls-CP86yoxo.js">
+</head>
+<body>
+<div id="stats" class="panel">loading…</div>
+<div id="knobs" class="panel">
+  <label for="relax">Thickness</label><input id="relax" type="range" min="0" max="100" value="53">
+  <label for="hold">Holds shape</label><input id="hold" type="range" min="50" max="2000" value="500">
+  <label for="cohesion">Cohesion</label><input id="cohesion" type="range" min="0" max="2000" value="900">
+  <label for="stick">Sticks to wire</label><input id="stick" type="range" min="0" max="300" value="0">
+  <label for="amount">Particles</label><select id="amount"><option>2000</option><option selected>3000</option><option>4000</option><option>5000</option></select>
+  <button id="add">Add drop (D)</button><button id="reset">Reset (R)</button>
+</div>
+<div id="help" class="panel">Hold left button to press the loop and drag · right button turns the view · wheel zooms</div>
+</body>
+</html>
